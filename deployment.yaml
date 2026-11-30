@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: java-devops-app
-          image: ACCOUNT_ID.dkr.ecr.us-east-2.amazonaws.com/java-devops-project:IMAGE_TAG
+          image: ACCOUNT_ID.dkr.ecr.us-east-2.amazonaws.com/java-devops-project:${{ github.sha }}
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8080
